@@ -1,6 +1,3 @@
-## Backend software architecture
-`diagram`
-
 ## Solution structure
 ```
 OrderPoint/
@@ -16,16 +13,16 @@ OrderPoint/
     └── OrderPoint.Infrastructure/         # Infrastructure layer (EF Core, DB)
 ```
 
-## Archtiectural style
-Order point follows **Clean Architecture** and **Domain-Driven Design**. The core principle is that:
+## Architectural style
+OrderPoint follows **Clean Architecture** and **Domain-Driven Design**. The core principle is that:
 - Domain has zero external dependencies - it is the innermost layer.
 - Application depends only on Domain (defines repository interfaces, orchestrates use-cases).
-- Infrastructure depends on Application (implements the repository interfaces).
+- Infrastructure depends on Application (implements the repository interfaces, implements third party services).
 - API depends on Application (sends commands/queries via MediatR) and Infrastructure (registered via DI).
 
 This makes domain logic completely isolated, independently testable, and free from framework coupling.
 
-`diagram`
+<img width="711" height="771" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/7465a7f0-465e-4429-ad63-804ed72a27db" />
 
 ## Layer breakdown
 
@@ -63,7 +60,7 @@ Orchestrates use-cases. No EF Core, no HTTP, no framework details.
 - All command and query handler types are `internal` - only command and query records are `public`.
 
 ### Infrastructure layer - `OrderPoint.Infrastructure`
-Implements application interfaces using ORM and database.
+Implements application interfaces using ORM and database, and implements third party services.
 
 | Folder                        | Contents |
 |-------------------------------|----------|

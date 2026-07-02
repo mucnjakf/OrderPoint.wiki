@@ -7,8 +7,7 @@
 - Aspire
 
 ### Backend
-- .NET 10
-- ASP.NET Core Web API
+- .NET 10 - ASP.NET Core Web API
 - Entity Framework Core
 - NPGSQL
 - MediatR
@@ -19,3 +18,6 @@
 ### Frontend
 - React.js
 - MUI
+- TanStack Query
+- Axios
+- Vite

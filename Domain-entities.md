@@ -13,6 +13,8 @@
 
 ### Category
 - Name
+- Description
+- Status
 - Items
 
 ### Item

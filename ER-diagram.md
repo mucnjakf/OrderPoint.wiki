@@ -23,7 +23,14 @@
 
 ### Category
 - **Name** : `string`
+- **Description**: `string`
+- **Status**: `CategoryStatus`
+- **ImageUrl**: `string`
 - **Items** : `List<Item>`
+
+### CategoryStatus
+- `active`
+- `inactive`
 
 ### Item
 - **Name** : `string`

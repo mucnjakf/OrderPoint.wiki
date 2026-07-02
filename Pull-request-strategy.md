@@ -20,10 +20,10 @@ Use clear, conventional titles such as:
 
 ### Pull request description template
 ```
-**Changes**
+### Changes
 - change 1
 - change 2
 ```
 
 ### Commit naming convention
-- Commit messages must use **lowercase letters**
+- Commit messages should be short and descriptive

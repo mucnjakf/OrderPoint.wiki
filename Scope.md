@@ -36,3 +36,4 @@
 - Analytics
 - Reporting
 - Notifications
+- Ticketing
