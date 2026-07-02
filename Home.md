@@ -1,1 +1,1 @@
-Welcome to the OrderPoint wiki!
+Welcome to the order-point wiki!
