@@ -8,3 +8,4 @@ TODO
 - bulk actions
 - maybe rerun copilot to generate backend and frontend software architecture
 - remove what is not needed
+- Jos jedna app, da konobar ima mobilnu i klika narudzbu koja automatski dode na sank
