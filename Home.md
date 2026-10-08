@@ -6,10 +6,10 @@ TODO
 - sorting change to enumeration maybe on ui
 - item status
 - bulk actions
-- maybe rerun copilot to generate backend and frontend software architecture
-- remove what is not needed
 - Jos jedna app, da konobar ima mobilnu i klika narudzbu koja automatski dode na sank
 - update portfolio
+
+---
 
 - CORS allows any origin. Nothing in a browser calls the API today; the Admin app calls it from the server. Should I remove CORS for now, or restrict it once the customer and bartender apps exist?
 - Scalar/OpenAPI docs are public in every environment. Should they be Development-only?
