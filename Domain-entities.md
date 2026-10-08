@@ -7,7 +7,10 @@
 - First name
 - Last name
 - Email
-- Password
+- Phone number
+- Status
+- Notes
+- Image URL
 - Role
 - Orders
 
