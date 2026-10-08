@@ -37,3 +37,4 @@
 - Reporting
 - Notifications
 - Ticketing
+- Jos jedna app, da konobar ima mobilnu i klika narudzbu koja automatski dode na sank
