@@ -8,6 +8,8 @@ TODO
 - bulk actions
 - Jos jedna app, da konobar ima mobilnu i klika narudzbu koja automatski dode na sank
 - update portfolio
+- update readme.md
+- make sure all entities are connected and displayed
 
 ---
 
