@@ -10,6 +10,7 @@ TODO
 - update portfolio
 - update readme.md
 - make sure all entities are connected and displayed
+- osim ovog sto treba regenerirati, vidjeti jel treba jos sto
 
 ---
 
