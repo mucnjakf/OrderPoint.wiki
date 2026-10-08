@@ -2,7 +2,6 @@ TODO
 - scalar API documentation
 - add logging, observa, health checks etc. uzet iz codexa da gledam ytbere i implement + bookify i devhabit
 - item status
-- bartender status
 - bulk actions
 
 ---
