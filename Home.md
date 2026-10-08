@@ -19,3 +19,10 @@ TODO
 - Times show in UTC. CreatedAtUtc.ToString("G") displays UTC, not your local time. Do you want local time, and should it come from the server or the browser?
 - The HttpClient name is a magic string. "OrderPointApi" appears in 3 places. Typed HttpClients are the recommended pattern, but switching changes a documented convention.
 
+---
+
+admin
+- fmucnjak@orderpoint.hr
+- fMucnjak123!
+
+
