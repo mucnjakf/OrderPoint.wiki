@@ -1,15 +1,14 @@
 TODO
 - scalar API documentation
 - add logging, observa, health checks etc. uzet iz codexa da gledam ytbere i implement + bookify i devhabit
-- change favicon.svg
-- figure out images
-- sorting change to enumeration maybe on ui
 - item status
+- bartender status
 - bulk actions
-- Jos jedna app, da konobar ima mobilnu i klika narudzbu koja automatski dode na sank
+
+---
+
 - update portfolio
 - update readme.md
-- make sure all entities are connected and displayed
 - osim ovog sto treba regenerirati, vidjeti jel treba jos sto
 
 ---
