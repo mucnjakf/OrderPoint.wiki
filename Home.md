@@ -1,6 +1,6 @@
 TODO
 - scalar API documentation
-- add logging, observa, health checks etc. uzet iz codexa da gledam ytbere i implement 
+- add logging, observa, health checks etc. uzet iz codexa da gledam ytbere i implement + bookify i devhabit
 - change favicon.svg
 - figure out images
 - sorting change to enumeration maybe on ui
