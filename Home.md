@@ -11,7 +11,6 @@ TODO
 
 ---
 
-- CORS allows any origin. Nothing in a browser calls the API today; the Admin app calls it from the server. Should I remove CORS for now, or restrict it once the customer and bartender apps exist?
 - pitaj, anything else?
 
 ---
