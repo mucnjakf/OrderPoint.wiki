@@ -19,6 +19,7 @@ low
 last
 
 - lightweight ai
+- bookify and devhabit things
 
 ---
 
