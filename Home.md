@@ -2,15 +2,12 @@ TODO
 
 high
 
-- admin: move light dark mode toggle from navbar into account, give it own section.
-- admin: confirmation dialog when removeing admin image.
-- admin: dashboard update besides right now also extract right now maybe
-- admin: table and list ux, keep fixed height so turning pages doesent jump
-- admin: bartender app health in ui
 
 ---
 
 mid
+
+- improve both logins
 
 ---
 
@@ -26,9 +23,14 @@ last
 
 - lightweight ai
 - bookify and devhabit things
+- u modularni monolit
 
 ---
 
 admin
 - fmucnjak@orderpoint.hr
 - fMucnjak123!
+
+bartender
+- filipm@orderpoint.hr
+- filipM123!
