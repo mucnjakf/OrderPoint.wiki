@@ -41,3 +41,5 @@ last
 - receipt
 - order review
 - Customer app: tables managed in the Admin, with printable QR codes per table, so only real tables can order.
+
+- maybe incorporate also payments and thing not coming from orders but coming from verbal orders, discuss with claude
