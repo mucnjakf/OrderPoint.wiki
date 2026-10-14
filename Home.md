@@ -2,30 +2,15 @@ TODO
 
 high
 
-- customer app is not matching bartender app in bottom navigation bar - fix that, align to whats properly implemented
-
-- Order lines show the item's current name and picture. Only the price is saved when the order is placed, so renaming "House Red" changes how past orders read.
-
-- The guest app loads the menu once per visit. If a price changes during a long visit, the cart shows the old total while the bar charges the new price.
-
-- The bartender lists load at most 50 orders per status. The Queue count stays correct. On a very busy day, a few finished orders could be missing from Done.
-
-- Image uploads trust the declared file type. The bytes aren't checked. Only the admin can upload, so the risk is low.
-
-- A deleted bartender who is still signed in gets "Bartender not found" on actions instead of being signed out. Deactivation is handled; deletion isn't.
-
-- Guests can't cancel a pending order, and declined orders show no reason. A decline reason was left out on purpose earlier.
-
 ---
 
 mid
-
-- are there any ui/ux improvements?
 
 ---
 
 low
 
-- update readme.md
+- update readme.md - dodati link na wiki za detalje
 - osim ovog sto treba regenerirati, vidjeti jel treba jos sto, Da mi napise tehnicku spec i sve o aplikaciji od feturea scopea svega
 - update portfolio ili Op u minimalist i detaljnije case study a u mucnjakf nes drugo 
+- u portfolio, image accordion with description and images as now, but each app gets their own image with multiple ui images
