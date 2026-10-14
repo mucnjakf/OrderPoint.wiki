@@ -47,3 +47,6 @@
 
 - in bartender app make the call bartender and bill please request full width in orders
 - in customer app instead of taping chip in top right corner for table, add table page and in the bottom menu, when opens there is the your table call bartender and bill please like we already have + your table section from settings, remove it from there and make sure in that new my table page data isnt redundant twice.
+
+- table stats in the Admin
+- open guest requests in the customer status bar
