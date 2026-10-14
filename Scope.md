@@ -38,3 +38,13 @@
 - Notifications
 - Ticketing
 - Jos jedna app, da konobar ima mobilnu i klika narudzbu koja automatski dode na sank
+
+- bookify and devhabit things
+- lightweight ai
+- u modularni monolit
+- payment - google pay, apple pay, paypal, manual
+- receipt
+- order review
+- Customer app: tables managed in the Admin, with printable QR codes per table, so only real tables can order.
+
+- maybe incorporate also payments etc and things not coming from orders customer app but coming from verbal orders, discuss with claude
