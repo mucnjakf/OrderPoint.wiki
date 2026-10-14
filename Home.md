@@ -27,19 +27,5 @@ mid
 low
 
 - update readme.md
-- osim ovog sto treba regenerirati, vidjeti jel treba jos sto
+- osim ovog sto treba regenerirati, vidjeti jel treba jos sto, Da mi napise tehnicku spec i sve o aplikaciji od feturea scopea svega
 - update portfolio ili Op u minimalist i detaljnije case study a u mucnjakf nes drugo 
-
----
-
-last
-
-- lightweight ai
-- bookify and devhabit things
-- u modularni monolit
-- payment - google pay, apple pay, paypal, manual
-- receipt
-- order review
-- Customer app: tables managed in the Admin, with printable QR codes per table, so only real tables can order.
-
-- maybe incorporate also payments and thing not coming from orders but coming from verbal orders, discuss with claude
