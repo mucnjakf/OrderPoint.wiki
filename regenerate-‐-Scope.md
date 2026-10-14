@@ -48,3 +48,6 @@
 - [x] Table page with table editor layout in admin, bart then has a view map of those tables
 
 - Jos jedna app, da konobar ima mobilnu i klika narudzbu koja automatski dode na sank | maybe incorporate also payments etc and things not coming from orders customer app but coming from verbal orders, discuss with claude - whole bar company management system
+
+- strongly typed portions
+- ability to scan with my mobile phone and access customer app, also with bartender app while local
