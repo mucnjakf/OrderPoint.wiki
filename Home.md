@@ -4,10 +4,6 @@ high
 
 ---
 
-complete bar management sytem, with inventory as well - insert remove what else
-
----
-
 mid
 
 ---
