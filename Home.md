@@ -2,13 +2,9 @@ TODO
 
 high
 
-- how to trigger refund
-- admin: payments
-- register: improve today
+---
 
-wait to implement completely then change whats not good.
-
-more padding in admin dashboard timeline today 7 day 30 day
+complete bar management sytem, with inventory as well - insert remove what else
 
 ---
 
