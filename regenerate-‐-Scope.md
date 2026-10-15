@@ -25,8 +25,6 @@
 - [x] CRUD category
 - [x] Read orders
 
-----------------------------------------------
-
 - [x] Customer app: tables managed in the Admin, with printable QR codes per table, so only real tables can order.
 - [x] Table page with table editor layout in admin, bart then has a view map of those tables
 
@@ -38,27 +36,3 @@
 - [x] receipt
 - [x] customer app should also be able to pay byu cash by going to register
 - [x] inventory
-
-## Post-MVP scope
-- modularni monolit
-
----
-
-combine bar i register app u register app - dont bring menu and my shift to register. everything else do. also ability to activate/deactivate categories and items.
-u bartender app table map i my shift
-
----
-
-admin
-- stock
-  - more spacing in stock table actions + view instead of clicking on row.
-  - remove level dropdown because cards above filter
-  - reorder button next to new stock item
-- suppliers
-  - filtering inputs are not aligned, search and sort have some spacing below.
-- deliveries
-  - record delivery form is broken delivered on and invoice number 
-
-make sure button delete is disabled everywhere where the deletion wouldnt suceed. i dont want to have button enabled just to get a snackbar saying it cant be deleted.
-
-trebaju li svi itemi dobiti recept kako to funkcionira
